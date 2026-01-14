@@ -1,0 +1,4 @@
+6.0 2.50
+Alice Johnson,101,89.95,3,Y,CC
+Bob Smith,214,109.50,1,N,CASH
+Carol Perez,303,95.00,2,Y,PAYPAL
